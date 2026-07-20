@@ -1,5 +1,5 @@
 {
-  "name": "rn-spin-win-wheel",
+  "name": "@velitsol/rn-spin-win-wheel",
   "version": "1.0.0",
   "description": "A highly customizable React Native Spin Wheel component with multiple winning modes, SVG rendering, and Reanimated animations.",
   "main": "lib/commonjs/index.js",
@@ -36,14 +36,14 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/rn-spin-win-wheel.git"
+    "url": "https://github.com/ahsan85/rn-spin-win-wheel.git"
   },
   "author": "Ahsan Rasheed",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/your-username/rn-spin-win-wheel/issues"
+    "url": "https://github.com/ahsan85/rn-spin-win-wheel/issues"
   },
-  "homepage": "https://github.com/your-username/rn-spin-win-wheel#readme",
+  "homepage": "https://github.com/ahsan85/rn-spin-win-wheel#readme",
   "peerDependencies": {
     "react": ">=18.0.0",
     "react-native": ">=0.72.0",
