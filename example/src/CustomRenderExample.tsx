@@ -1,8 +1,8 @@
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { Path } from 'react-native-svg';
-import { SpinWheel } from 'rn-spin-win-wheel';
-import type { SpinWheelPrize, SegmentRenderProps, PointerRenderProps } from 'rn-spin-win-wheel';
+import { SpinWheel } from '@velitsol/rn-spin-win-wheel';
+import type { SpinWheelPrize, SegmentRenderProps, PointerRenderProps } from '@velitsol/rn-spin-win-wheel';
 
 const prizes: SpinWheelPrize[] = [
   { id: 1, label: '🎉 Win', color: '#FF6B6B' },

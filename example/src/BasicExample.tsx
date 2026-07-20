@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { View, Text, StyleSheet, Alert } from 'react-native';
-import { SpinWheel } from 'rn-spin-win-wheel';
-import type { SpinWheelPrize } from 'rn-spin-win-wheel';
+import { SpinWheel } from '@velitsol/rn-spin-win-wheel';
+import type { SpinWheelPrize } from '@velitsol/rn-spin-win-wheel';
 
 const prizes: SpinWheelPrize[] = [
   { id: 1, label: 'Rs. 50\nOff', color: '#FF6B6B', weight: 30 },

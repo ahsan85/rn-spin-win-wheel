@@ -1,4 +1,4 @@
-# rn-spin-win-wheel
+# @velitsol/rn-spin-win-wheel
 
 A highly customizable React Native Spin Wheel (fortune wheel) component with 5 winning modes, smooth Reanimated animations, SVG rendering, and full TypeScript support.
 
@@ -9,7 +9,7 @@ Works with React Native CLI and Expo. Fully offline — no backend required.
 ## Installation
 
 ```sh
-yarn add rn-spin-win-wheel
+yarn add @velitsol/rn-spin-win-wheel
 # Peer dependencies
 yarn add react-native-reanimated react-native-svg
 ```
@@ -21,7 +21,7 @@ Follow the setup guides for [react-native-reanimated](https://docs.swmansion.com
 ## Quick Start
 
 ```tsx
-import { SpinWheel } from 'rn-spin-win-wheel';
+import { SpinWheel } from '@velitsol/rn-spin-win-wheel';
 
 const prizes = [
   { id: 1, label: '10% Off',       color: '#4ECDC4', weight: 25 },
