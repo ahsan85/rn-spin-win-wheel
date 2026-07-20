@@ -1,0 +1,8 @@
+node_modules/
+example/node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# lib/ is intentionally committed so GitHub installs work without a build step
+# (yarn add velitsol/rn-spin-win-wheel)

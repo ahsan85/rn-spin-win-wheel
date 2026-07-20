@@ -1,0 +1,17 @@
+{
+  "name": "rn-spin-win-wheel-example",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start"
+  },
+  "dependencies": {
+    "react": "18.2.0",
+    "react-native": "0.73.0",
+    "react-native-reanimated": "^3.6.0",
+    "react-native-svg": "^15.0.0",
+    "rn-spin-win-wheel": "link:../"
+  }
+}
