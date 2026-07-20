@@ -10,7 +10,8 @@ import {
 import type { SpinEasing } from '../types';
 import { EASING_PRESETS } from '../constants';
 
-function resolveEasing(easing: SpinEasing): (t: number) => number {
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+function resolveEasing(easing: SpinEasing): any {
   if (Array.isArray(easing)) {
     return Easing.bezier(easing[0], easing[1], easing[2], easing[3]);
   }

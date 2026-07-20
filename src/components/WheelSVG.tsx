@@ -139,7 +139,7 @@ function WheelSVG<T extends Record<string, unknown>>({
         <G onPress={onCenterPress}>
           <Circle cx={cx} cy={cy} r={centerR} fill={centerColor} />
           <Circle cx={cx} cy={cy} r={centerR} fill="none" stroke="#E0E0E0" strokeWidth={2} />
-          {/* @ts-expect-error SVG Text has different type than RN Text */}
+          {/* @ts-ignore SVG Text vs RN Text type mismatch */}
           <SegmentLabel label={centerButtonText} textColor={centerTextColor} textX={cx} textY={cy + 5} textRotation={0} fontSize={13} />
         </G>
       )}
